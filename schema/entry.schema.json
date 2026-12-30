@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/tirion-tools/loloem/main/schema/entry.schema.json",
+  "title": "LOLOEM Entry",
+  "description": "Catalog record for a vulnerable, hijackable, or abandoned OEM user-mode co-installer, updater, or hardware helper.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "vendor",
+    "product",
+    "component",
+    "category",
+    "os",
+    "cves",
+    "cwes",
+    "severity",
+    "eol",
+    "detection_mode",
+    "file_globs",
+    "default_paths",
+    "service_names",
+    "vulnerable_sha256",
+    "summary",
+    "remediation",
+    "references",
+    "added_date",
+    "updated_date"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{3,80}$"
+    },
+    "vendor": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 64
+    },
+    "product": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 128
+    },
+    "component": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 128
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "co_installer",
+        "oem_updater",
+        "peripheral_installer",
+        "hardware_utility",
+        "support_agent"
+      ]
+    },
+    "os": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": ["windows", "macos", "linux"]
+      }
+    },
+    "cves": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^CVE-[0-9]{4}-[0-9]{4,7}$"
+      }
+    },
+    "cwes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^CWE-[0-9]{1,5}$"
+      }
+    },
+    "cvss_score": {
+      "type": ["number", "null"],
+      "minimum": 0.0,
+      "maximum": 10.0
+    },
+    "severity": {
+      "type": "string",
+      "enum": ["medium", "high", "critical"]
+    },
+    "eol": {
+      "type": "boolean"
+    },
+    "detection_mode": {
+      "type": "string",
+      "enum": ["eol_file_presence", "version_or_hash"]
+    },
+    "affected_versions": {
+      "type": ["string", "null"],
+      "maxLength": 200
+    },
+    "fixed_version": {
+      "type": ["string", "null"],
+      "maxLength": 128
+    },
+    "file_globs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 128
+      }
+    },
+    "default_paths": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 260
+      }
+    },
+    "service_names": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 128
+      }
+    },
+    "vulnerable_sha256": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 600
+    },
+    "remediation": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 600
+    },
+    "remediation_url": {
+      "type": ["string", "null"],
+      "pattern": "^https://"
+    },
+    "references": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^https://"
+      }
+    },
+    "added_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "updated_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    }
+  }
+}

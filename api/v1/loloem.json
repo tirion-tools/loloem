@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "catalog": "loloem",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/tirion-tools/loloem",
+  "entry_count": 7,
+  "entries": [
+    {
+      "id": "asus-armoury-crate-cve-2025-3464",
+      "vendor": "ASUS",
+      "product": "ASUS Armoury Crate",
+      "component": "AsusCertService / AsIO3",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2025-3464"
+      ],
+      "cwes": [
+        "CWE-367"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "ASUS Armoury Crate prior to March 2025 security update (AsIO3 authorization check)",
+      "fixed_version": "Armoury Crate 5.9.14.0+ / updated AsusCertService",
+      "file_globs": [
+        "AsusCertService.exe",
+        "AsIO3.sys"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\ASUS\\AsusCertService",
+        "C:\\Windows\\System32\\drivers"
+      ],
+      "service_names": [
+        "AsusCertService",
+        "AsIO3"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Time-of-Check Time-of-Use (TOCTOU) authorization bypass in ASUS Armoury Crate (AsusCertService / AsIO3.sys) allows a low-privileged local user using NTFS hardlinks to bypass caller validation and achieve SYSTEM privilege escalation.",
+      "remediation": "Update ASUS Armoury Crate to the latest version via the official ASUS installer or uninstall Armoury Crate if not needed.",
+      "remediation_url": "https://www.asus.com/security-advisory/",
+      "references": [
+        "https://www.asus.com/security-advisory/",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-3464"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "asus-asgcoinstaller-cve-2026-137719",
+      "vendor": "ASUS",
+      "product": "ASUS Smart Gesture Touchpad Driver (Legacy)",
+      "component": "ASGCoInstaller",
+      "category": "co_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2026-137719"
+      ],
+      "cwes": [
+        "CWE-427"
+      ],
+      "cvss_score": 7.3,
+      "severity": "high",
+      "eol": true,
+      "detection_mode": "eol_file_presence",
+      "affected_versions": "All legacy ASUS Smart Gesture packages across 239 End-of-Life ASUS notebook models",
+      "fixed_version": null,
+      "file_globs": [
+        "ASGCoInstaller*.dll"
+      ],
+      "default_paths": [
+        "C:\\Windows\\System32",
+        "C:\\Windows\\SysWOW64",
+        "C:\\Windows\\System32\\DriverStore\\FileRepository",
+        "C:\\Program Files (x86)\\ASUS\\ASUS Smart Gesture"
+      ],
+      "service_names": [],
+      "vulnerable_sha256": [],
+      "summary": "Uncontrolled Search Path Element (CWE-427) in the End-of-Life ASUS Smart Gesture touchpad driver co-installer (ASGCoInstaller). A standard local user can plant a crafted library in a writable directory and escalate privileges to SYSTEM. ASUS will not release a patched driver for the 239 affected EOL laptop models.",
+      "remediation": "Download and run ASUS's official removal utility (ASGCoInstallerRemediation.zip) from the ASUS Security Advisory to remove the vulnerable co-installer files, or retire the unsupported EOL device.",
+      "remediation_url": "https://www.asus.com/security-advisory/",
+      "references": [
+        "https://www.asus.com/security-advisory/",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-137719"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "asus-driverhub-cve-2025-3462-3463",
+      "vendor": "ASUS",
+      "product": "ASUS DriverHub",
+      "component": "AsusDriverHub",
+      "category": "oem_updater",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2025-3462",
+        "CVE-2025-3463"
+      ],
+      "cwes": [
+        "CWE-346",
+        "CWE-295"
+      ],
+      "cvss_score": 9.4,
+      "severity": "critical",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "ASUS DriverHub versions prior to 1.0.1.5",
+      "fixed_version": "1.0.1.5",
+      "file_globs": [
+        "AsusDriverHub*.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\ASUS\\DriverHub",
+        "C:\\Program Files (x86)\\ASUS\\DriverHub"
+      ],
+      "service_names": [
+        "AsusDriverHub"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Improper origin validation and certificate validation in the ASUS DriverHub local HTTP background service allow a malicious website to invoke the local updater and execute attacker-controlled installers with elevated privileges.",
+      "remediation": "Update ASUS DriverHub to version 1.0.1.5 or later, or uninstall ASUS DriverHub and install drivers manually from the ASUS support portal.",
+      "remediation_url": "https://www.asus.com/security-advisory/",
+      "references": [
+        "https://www.asus.com/security-advisory/",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-3462",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-3463"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "dell-supportassist-cve-2022-29092",
+      "vendor": "Dell",
+      "product": "Dell SupportAssist Client",
+      "component": "SupportAssistAgent",
+      "category": "support_agent",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2022-29092"
+      ],
+      "cwes": [
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Home PCs <= 3.11.0; Commercial PCs <= 3.2.0",
+      "fixed_version": "3.11.4 (Home) / 3.2.1 (Commercial)",
+      "file_globs": [
+        "SupportAssistAgent.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\Dell\\SupportAssistAgent"
+      ],
+      "service_names": [
+        "SupportAssistAgent"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Local privilege escalation in Dell SupportAssist Client allows an unprivileged local user to abuse SupportAssist components and gain administrator privileges on Windows.",
+      "remediation": "Update Dell SupportAssist to 3.11.4+ (Home) or 3.2.1+ (Commercial), or uninstall SupportAssist if you do not rely on automated Dell diagnostics.",
+      "remediation_url": "https://www.dell.com/support/kbdoc/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-29092"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "lenovo-service-bridge-cve-2024-4696",
+      "vendor": "Lenovo",
+      "product": "Lenovo Service Bridge",
+      "component": "LSB.exe",
+      "category": "support_agent",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2024-4696"
+      ],
+      "cwes": [
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Lenovo Service Bridge versions prior to 5.0.2.21",
+      "fixed_version": "5.0.2.21",
+      "file_globs": [
+        "LSB.exe",
+        "LSBUpdater.exe"
+      ],
+      "default_paths": [
+        "C:\\Users\\*\\AppData\\Local\\Programs\\Lenovo\\Lenovo Service Bridge",
+        "C:\\Program Files (x86)\\Lenovo\\Lenovo Service Bridge"
+      ],
+      "service_names": [
+        "LenovoServiceBridge"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Local privilege escalation vulnerability in Lenovo Service Bridge allows a local authenticated user to execute code with elevated privileges.",
+      "remediation": "Update Lenovo Service Bridge to version 5.0.2.21 or newer, or uninstall Lenovo Service Bridge when not actively running Lenovo web diagnostics.",
+      "remediation_url": "https://pcsupport.lenovo.com/us/en/product_security/home",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-4696",
+        "https://pcsupport.lenovo.com/us/en/product_security/home"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "razer-synapse-installer-cve-2021-44226",
+      "vendor": "Razer",
+      "product": "Razer Synapse 3",
+      "component": "RazerInstaller.exe",
+      "category": "peripheral_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2021-44226"
+      ],
+      "cwes": [
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Razer Synapse Installer packages prior to August 2021 fix",
+      "fixed_version": "Patched RazerInstaller (post-August 2021)",
+      "file_globs": [
+        "RazerInstaller.exe"
+      ],
+      "default_paths": [
+        "C:\\Windows\\Installer\\Razer",
+        "C:\\Windows\\System32\\DriverStore\\FileRepository"
+      ],
+      "service_names": [],
+      "vulnerable_sha256": [],
+      "summary": "Windows Update automatically launches RazerInstaller.exe with NT AUTHORITY\\SYSTEM privileges when a Razer USB peripheral is connected. Older installer packages exposed an interactive file chooser dialog running as SYSTEM, letting any local user launch an elevated PowerShell prompt.",
+      "remediation": "Update Razer Synapse to the latest release and ensure Windows Update device driver packages are current.",
+      "remediation_url": "https://www.razer.com/synapse-3",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-44226"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "razer-synapse-service-cve-2022-47631",
+      "vendor": "Razer",
+      "product": "Razer Synapse 3",
+      "component": "Razer Synapse Service",
+      "category": "peripheral_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2022-47631"
+      ],
+      "cwes": [
+        "CWE-427",
+        "CWE-276"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Razer Synapse 3 versions prior to vendor permission hardening",
+      "fixed_version": "Patched Razer Synapse 3 release",
+      "file_globs": [
+        "Razer Synapse Service.exe"
+      ],
+      "default_paths": [
+        "C:\\ProgramData\\Razer\\Synapse3\\Service\\bin",
+        "C:\\Program Files (x86)\\Razer\\Synapse3\\Service"
+      ],
+      "service_names": [
+        "Razer Synapse Service"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Insecure directory permissions under ProgramData\\Razer\\Synapse3\\Service\\bin allow a low-privileged local user to place a malicious DLL loaded by the privileged Razer Synapse service, escalating to SYSTEM.",
+      "remediation": "Update Razer Synapse 3 to the latest version and verify that standard users cannot write to the Razer Synapse Service binary directory.",
+      "remediation_url": "https://www.razer.com/synapse-3",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-47631"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    }
+  ]
+}
