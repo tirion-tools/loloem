@@ -3,8 +3,145 @@
   "catalog": "loloem",
   "license": "Apache-2.0",
   "repository": "https://github.com/tirion-tools/loloem",
-  "entry_count": 7,
+  "entry_count": 38,
   "entries": [
+    {
+      "id": "acer-care-center-cve-2022-24285-2025-5491",
+      "vendor": "Acer",
+      "product": "Acer Care Center",
+      "component": "ACCsvc.exe",
+      "category": "support_agent",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2022-24285",
+        "CVE-2025-5491",
+        "CVE-2026-9490"
+      ],
+      "cwes": [
+        "CWE-276",
+        "CWE-284"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Acer Care Center prior to 4.00.3042 (CVE-2022-24285) and later vulnerable named-pipe builds",
+      "fixed_version": "Latest Acer Care Center security release",
+      "file_globs": [
+        "ACCsvc.exe",
+        "ACCStd.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\Acer\\Care Center",
+        "C:\\Program Files\\Acer\\Care Center"
+      ],
+      "service_names": [
+        "ACCsvc"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Insecure Windows named-pipe access control lists in Acer Care Center (ACCsvc.exe) allow low-privileged local users to send arbitrary commands to the SYSTEM background service and escalate privileges.",
+      "remediation": "Update Acer Care Center to the latest version from Acer Support or uninstall Acer Care Center if you do not need automated Acer diagnostics.",
+      "remediation_url": "https://www.acer.com/support",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-24285",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-5491",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-9490"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "acer-nitrosense-cve-2026-9489-9789",
+      "vendor": "Acer",
+      "product": "Acer NitroSense",
+      "component": "NitroSense Service",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2026-9489",
+        "CVE-2026-9789"
+      ],
+      "cwes": [
+        "CWE-276",
+        "CWE-284"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Unpatched Acer NitroSense builds prior to 2026 named-pipe hardening",
+      "fixed_version": "Patched Acer NitroSense 2026 release",
+      "file_globs": [
+        "PSAgent.exe",
+        "NitroSense*.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\Acer\\NitroSense Service",
+        "C:\\Program Files (x86)\\Acer\\NitroSense Service"
+      ],
+      "service_names": [
+        "NitroSense Service"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Weak named-pipe permissions and access-control checks in Acer NitroSense allow unprivileged local users to interact with the privileged hardware management service and escalate privileges.",
+      "remediation": "Update Acer NitroSense from the Acer support portal for your laptop model, or uninstall it if not required.",
+      "remediation_url": "https://www.acer.com/support",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-9489",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-9789"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "amd-ryzen-master-cve-2024-21966-2025-54512",
+      "vendor": "AMD",
+      "product": "AMD Ryzen Master",
+      "component": "Ryzen Master Installer / Utility",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2024-21966",
+        "CVE-2025-54512"
+      ],
+      "cwes": [
+        "CWE-427"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "AMD Ryzen Master utility and installer builds prior to AMD security bulletins",
+      "fixed_version": "Latest AMD Ryzen Master release from amd.com",
+      "file_globs": [
+        "AMD Ryzen Master.exe",
+        "AMDRyzenMasterDriver*.sys"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\AMD\\RyzenMaster\\bin",
+        "C:\\Program Files\\AMD\\CNext\\CNext"
+      ],
+      "service_names": [
+        "AMDRyzenMasterDriverV22"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Uncontrolled Search Path Element (CWE-427) DLL hijacking flaws in the AMD Ryzen Master utility and installer allow a low-privileged local user to side-load a malicious DLL and execute code with elevated privileges.",
+      "remediation": "Update AMD Ryzen Master to the latest signed release from amd.com, or uninstall Ryzen Master if you do not actively tune CPU settings.",
+      "remediation_url": "https://www.amd.com/en/resources/product-security.html",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-21966",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-54512",
+        "https://www.amd.com/en/resources/product-security.html"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
     {
       "id": "asus-armoury-crate-cve-2025-3464",
       "vendor": "ASUS",
@@ -137,6 +274,228 @@
       "updated_date": "2026-12-30"
     },
     {
+      "id": "asus-live-update-cve-2025-59374",
+      "vendor": "ASUS",
+      "product": "ASUS Live Update (Legacy)",
+      "component": "ASUS Live Update",
+      "category": "oem_updater",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2025-59374"
+      ],
+      "cwes": [
+        "CWE-506"
+      ],
+      "cvss_score": 9.3,
+      "severity": "critical",
+      "eol": true,
+      "detection_mode": "eol_file_presence",
+      "affected_versions": "All legacy ASUS Live Update installations (End-of-Support; CISA KEV)",
+      "fixed_version": null,
+      "file_globs": [
+        "LiveUpdate.exe",
+        "ASUSLiveUpdate*.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\ASUS\\ASUS Live Update",
+        "C:\\Program Files\\ASUS\\ASUS Live Update"
+      ],
+      "service_names": [
+        "ASUSLiveUpdate"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Discontinued ASUS Live Update client affected by the Operation ShadowHammer supply-chain backdoor (CVE-2025-59374, CISA KEV). ASUS has ended support for legacy ASUS Live Update and CISA instructs users to remove it completely.",
+      "remediation": "Uninstall ASUS Live Update completely from Windows Apps & Features and delete C:\\Program Files (x86)\\ASUS\\ASUS Live Update. Use MyASUS or manual driver downloads from asus.com instead.",
+      "remediation_url": "https://www.asus.com/security-advisory/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-59374",
+        "https://www.asus.com/security-advisory/"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "brother-driver-installer-cve-2025-49797",
+      "vendor": "Brother",
+      "product": "Brother Windows Printer Driver Installers",
+      "component": "Brother Driver Setup Utility",
+      "category": "peripheral_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2025-49797"
+      ],
+      "cwes": [
+        "CWE-427",
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Multiple Brother Windows driver installers prior to 2025 patched packages",
+      "fixed_version": "Updated Brother driver installers from support.brother.com",
+      "file_globs": [
+        "BrInst*.exe",
+        "BrRemPnP*.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\Brother",
+        "C:\\Program Files\\Brother"
+      ],
+      "service_names": [],
+      "vulnerable_sha256": [],
+      "summary": "Privilege escalation vulnerability in multiple Brother Windows printer driver installers allows an unprivileged local user to trigger arbitrary program execution with administrative privileges.",
+      "remediation": "Download and use only updated Brother driver installers from support.brother.com and delete old downloaded installer packages.",
+      "remediation_url": "https://support.brother.com/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-49797"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "corsair-icue-cve-2020-8808",
+      "vendor": "Corsair",
+      "product": "Corsair iCUE",
+      "component": "iCUE / CorsairLLAccess64",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2020-8808"
+      ],
+      "cwes": [
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Corsair iCUE packages shipping vulnerable CorsairLLAccess64.sys prior to 3.27",
+      "fixed_version": "iCUE 3.27+ / iCUE 5.x",
+      "file_globs": [
+        "iCUE.exe",
+        "CorsairLLAccess64.sys"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\Corsair\\CORSAIR iCUE 4 Software",
+        "C:\\Program Files\\Corsair\\CORSAIR iCUE5 Software",
+        "C:\\Program Files (x86)\\Corsair\\CORSAIR iCUE Software"
+      ],
+      "service_names": [
+        "CorsairService",
+        "CorsairLLAService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Legacy Corsair iCUE companion driver (CorsairLLAccess64.sys) exposed unrestricted physical memory read/write access to low-integrity local processes, enabling SYSTEM privilege escalation.",
+      "remediation": "Update Corsair iCUE to the latest iCUE 5.x release and remove older iCUE 3.x installations.",
+      "remediation_url": "https://www.corsair.com/downloads",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2020-8808"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "dell-alienware-command-center-cve-2024-38301-2026",
+      "vendor": "Dell",
+      "product": "Alienware Command Center (AWCC)",
+      "component": "AWCCService",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2024-38301",
+        "CVE-2025-43726",
+        "CVE-2026-24510",
+        "CVE-2026-32655",
+        "CVE-2026-81452"
+      ],
+      "cwes": [
+        "CWE-269",
+        "CWE-250"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Alienware Command Center 5.x and unpatched 6.x releases",
+      "fixed_version": "Latest patched Alienware Command Center 6.x release",
+      "file_globs": [
+        "AWCC.exe",
+        "AWCC.Background.Server.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\Alienware\\Alienware Command Center",
+        "C:\\Program Files\\Dell\\AWCC"
+      ],
+      "service_names": [
+        "AWCCService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Multiple local privilege escalation flaws across Alienware Command Center 5.x and 6.x branches stemming from improper privilege management and insecure file handling allow standard local users to gain elevated privileges.",
+      "remediation": "Update Alienware Command Center to the latest patched 6.x build from Dell Support, or uninstall AWCC if not needed.",
+      "remediation_url": "https://www.dell.com/support/security/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-38301",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-43726",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-24510",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-32655",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-81452"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "dell-command-update-cve-2026-58565",
+      "vendor": "Dell",
+      "product": "Dell Command | Update",
+      "component": "DellCommandUpdate / dcu-cli",
+      "category": "oem_updater",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2026-58565"
+      ],
+      "cwes": [
+        "CWE-862"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Dell Command | Update versions prior to 5.7.1",
+      "fixed_version": "5.7.1",
+      "file_globs": [
+        "DellCommandUpdate.exe",
+        "dcu-cli.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\Dell\\CommandUpdate",
+        "C:\\Program Files (x86)\\Dell\\CommandUpdate"
+      ],
+      "service_names": [
+        "DellClientManagementService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Missing authorization vulnerability (CWE-862) in Dell Command | Update prior to 5.7.1 allows a low-privileged local user to invoke privileged updater operations and escalate privileges.",
+      "remediation": "Update Dell Command | Update to version 5.7.1 or newer from Dell Support.",
+      "remediation_url": "https://www.dell.com/support/security/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-58565",
+        "https://www.dell.com/support/security/"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
       "id": "dell-supportassist-cve-2022-29092",
       "vendor": "Dell",
       "product": "Dell SupportAssist Client",
@@ -172,6 +531,449 @@
       "remediation_url": "https://www.dell.com/support/kbdoc/",
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2022-29092"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "epson-printer-drivers-cve-2025-42598",
+      "vendor": "Epson",
+      "product": "Seiko Epson Windows Printer Drivers",
+      "component": "Epson Printer Driver / Software Updater",
+      "category": "peripheral_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2025-42598"
+      ],
+      "cwes": [
+        "CWE-276"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Multiple Epson Windows printer drivers on non-English Windows installations prior to Security Support Tool",
+      "fixed_version": "Patched via Epson Printer Driver Security Support Tool",
+      "file_globs": [
+        "E_YATIHJE.EXE",
+        "EPUPDATE.EXE"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\Epson Software",
+        "C:\\Program Files\\Epson Software"
+      ],
+      "service_names": [],
+      "vulnerable_sha256": [],
+      "summary": "Improper default permissions (CWE-276) in Seiko Epson Windows printer driver directories on non-English OS installations allow low-privileged local users to overwrite driver DLLs and escalate privileges to SYSTEM.",
+      "remediation": "Run the official Epson Printer Driver Security Support Tool via Epson Software Updater or reinstall the latest printer drivers from epson.com.",
+      "remediation_url": "https://epson.com/support",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-42598"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "gigabyte-app-center-cve-2018-19320",
+      "vendor": "Gigabyte",
+      "product": "Gigabyte App Center (Legacy)",
+      "component": "AppCenter / GDrv",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2018-19320",
+        "CVE-2018-19321",
+        "CVE-2018-19322"
+      ],
+      "cwes": [
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "critical",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Legacy Gigabyte App Center / AORUS Graphics Engine shipping GDrv.sys (CISA KEV)",
+      "fixed_version": "Uninstall legacy App Center / update to patched Gigabyte Control Center",
+      "file_globs": [
+        "AppCenter.exe",
+        "gdrv.sys"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\GIGABYTE\\AppCenter",
+        "C:\\Windows\\System32\\drivers"
+      ],
+      "service_names": [
+        "gdrv"
+      ],
+      "vulnerable_sha256": [
+        "31f4cfb4c71da44120752721103a16512444c13c2ac2d857a7e6f13cb679b427"
+      ],
+      "summary": "Legacy Gigabyte App Center bundled the vulnerable GDrv kernel driver (CVE-2018-19320, CISA KEV), exposing arbitrary Ring 0 physical memory read/write and I/O access actively exploited by ransomware groups to disable security software.",
+      "remediation": "Uninstall legacy Gigabyte App Center and remove gdrv.sys; enable Windows Core Isolation -> Memory Integrity (HVCI).",
+      "remediation_url": "https://www.gigabyte.com/Support/Security",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2018-19320",
+        "https://www.gigabyte.com/Support/Security"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "gigabyte-control-center-cve-2026-4415-4416",
+      "vendor": "Gigabyte",
+      "product": "Gigabyte Control Center (GCC)",
+      "component": "GCC / EasyTuneEngineService",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2026-4415",
+        "CVE-2026-4416"
+      ],
+      "cwes": [
+        "CWE-23",
+        "CWE-502"
+      ],
+      "cvss_score": 9.8,
+      "severity": "critical",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Gigabyte Control Center / EasyTuneEngineService prior to 2026 security updates",
+      "fixed_version": "Latest patched Gigabyte Control Center release",
+      "file_globs": [
+        "GCC.exe",
+        "EasyTuneEngineService.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\GIGABYTE\\Control Center",
+        "C:\\Program Files (x86)\\GIGABYTE\\EasyTuneEngineService"
+      ],
+      "service_names": [
+        "EasyTuneEngineService",
+        "GigabyteUpdateService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Critical unauthenticated relative path traversal arbitrary file write in Gigabyte Control Center's pairing service (CVE-2026-4415) and insecure .NET Remoting BinaryFormatter deserialization over the GigabyteEngine named pipe in EasyTuneEngineService (CVE-2026-4416) enable remote code execution and SYSTEM privilege escalation.",
+      "remediation": "Update Gigabyte Control Center immediately from gigabyte.com, or uninstall GCC and EasyTuneEngineService if you do not need Windows-side motherboard tuning.",
+      "remediation_url": "https://www.gigabyte.com/Support/Security",
+      "references": [
+        "https://www.gigabyte.com/Support/Security",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-4415",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-4416"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "hp-omen-gaming-hub-cve-2021-3437",
+      "vendor": "HP",
+      "product": "HP OMEN Gaming Hub",
+      "component": "OMEN Gaming Hub / HpPortIox64",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2021-3437"
+      ],
+      "cwes": [
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "HP OMEN Gaming Hub SDK package prior to 1.0.44",
+      "fixed_version": "OMEN Gaming Hub SDK 1.0.44+",
+      "file_globs": [
+        "OmenCommandCenterBackground.exe",
+        "HpPortIox64.sys"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\HP\\OMEN Gaming Hub",
+        "C:\\Windows\\System32\\drivers"
+      ],
+      "service_names": [
+        "HPOmenCap"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "HP OMEN Gaming Hub bundled a WinRing0-derived low-level driver (HpPortIox64.sys, CVE-2021-3437) exposing unrestricted kernel I/O and physical memory access to standard local users, enabling SYSTEM privilege escalation.",
+      "remediation": "Update HP OMEN Gaming Hub and OMEN SDK via Microsoft Store or uninstall OMEN Gaming Hub if not needed.",
+      "remediation_url": "https://support.hp.com/us-en/security-bulletins",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-3437"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "hp-print-and-scan-doctor-cve-2023-5671-2021-3440",
+      "vendor": "HP",
+      "product": "HP Print and Scan Doctor",
+      "component": "HPPSdr.exe",
+      "category": "support_agent",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2023-5671",
+        "CVE-2021-3440"
+      ],
+      "cwes": [
+        "CWE-427",
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": true,
+      "detection_mode": "eol_file_presence",
+      "affected_versions": "All versions (officially retired by HP on May 27, 2025)",
+      "fixed_version": null,
+      "file_globs": [
+        "HPPSdr.exe",
+        "HPDiagnosticCoreUI.exe"
+      ],
+      "default_paths": [
+        "C:\\HP\\Diagnostics\\PSDR",
+        "C:\\Program Files (x86)\\HP\\Diagnostics\\PSDR"
+      ],
+      "service_names": [],
+      "vulnerable_sha256": [],
+      "summary": "HP Print and Scan Doctor (HPPSdr.exe) suffered from repeated local privilege escalation vulnerabilities and was officially retired by HP on May 27, 2025. Remaining installations are unmaintained and pose ongoing local security risks.",
+      "remediation": "Uninstall HP Print and Scan Doctor via Windows Apps & Features and delete C:\\HP\\Diagnostics\\PSDR. Use Diagnose & Fix inside the current HP app instead.",
+      "remediation_url": "https://support.hp.com/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2023-5671",
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-3440"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "hp-support-assistant-cve-2022-38395",
+      "vendor": "HP",
+      "product": "HP Support Assistant (HPSA)",
+      "component": "HP Performance Tune-up / Fusion",
+      "category": "support_agent",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2022-38395"
+      ],
+      "cwes": [
+        "CWE-427"
+      ],
+      "cvss_score": 8.2,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "HP Support Assistant < 9.11 (including EOL 8.x) / HP Fusion < 1.38.2601.0",
+      "fixed_version": "HP Support Assistant 9.11+ / Fusion 1.38.2601.0+",
+      "file_globs": [
+        "HPSupportSolutionsFrameworkService.exe",
+        "HPPerformanceTuneUp*.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\HP\\HP Support Framework",
+        "C:\\Program Files (x86)\\Hewlett-Packard\\HP Support Framework"
+      ],
+      "service_names": [
+        "HPSupportSolutionsFrameworkService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Uncontrolled Search Path Element (CWE-427) DLL hijacking in HP Support Assistant and its Fusion subsystem lets a low-privileged local user drop a malicious DLL loaded with NT AUTHORITY\\SYSTEM privileges when HP Performance Tune-up runs.",
+      "remediation": "Update HP Support Assistant to version 9.11 or newer via Microsoft Store and remove legacy 8.x installations, or uninstall HP Support Assistant if unused.",
+      "remediation_url": "https://support.hp.com/us-en/security-bulletins",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-38395",
+        "https://support.hp.com/us-en/security-bulletins"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "hp-touchpoint-analytics-cve-2019-6333-2025-1697",
+      "vendor": "HP",
+      "product": "HP Touchpoint Analytics Client",
+      "component": "TouchpointAnalyticsClientService",
+      "category": "support_agent",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2019-6333",
+        "CVE-2025-1697"
+      ],
+      "cwes": [
+        "CWE-427",
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "HP Touchpoint Analytics Client prior to 4.2.2439",
+      "fixed_version": "4.2.2439",
+      "file_globs": [
+        "TouchpointAnalyticsClientService.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\HP\\HP Touchpoint Analytics Client",
+        "C:\\Program Files (x86)\\HP\\HP Touchpoint Analytics Client"
+      ],
+      "service_names": [
+        "HpTouchpointAnalyticsService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "DLL hijacking (CVE-2019-6333) and local privilege escalation (CVE-2025-1697) in the SYSTEM-privileged HP Touchpoint Analytics Client telemetry service allow local attackers to execute code with SYSTEM privileges.",
+      "remediation": "Update HP Touchpoint Analytics Client to version 4.2.2439 or newer, or uninstall the telemetry client completely.",
+      "remediation_url": "https://support.hp.com/us-en/security-bulletins",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2019-6333",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-1697"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "huawei-pc-manager-cve-2020-1817-1844",
+      "vendor": "Huawei",
+      "product": "Huawei PC Manager",
+      "component": "PCManager",
+      "category": "support_agent",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2019-5241",
+        "CVE-2020-1817",
+        "CVE-2020-1844"
+      ],
+      "cwes": [
+        "CWE-276",
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Huawei PC Manager versions prior to 10.0.2.99",
+      "fixed_version": "10.0.2.99+",
+      "file_globs": [
+        "PCManager.exe",
+        "MateBookService.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\Huawei\\PCManager",
+        "C:\\Program Files (x86)\\Huawei\\PCManager"
+      ],
+      "service_names": [
+        "MateBookService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Improper permission management and insecure driver/service interfaces in Huawei PC Manager prior to 10.x allow local authenticated users to inject commands or tamper with files to achieve SYSTEM privilege escalation.",
+      "remediation": "Update Huawei PC Manager to the latest release from consumer.huawei.com or uninstall it if unused.",
+      "remediation_url": "https://consumer.huawei.com/en/support/pc-manager/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2019-5241",
+        "https://nvd.nist.gov/vuln/detail/CVE-2020-1817",
+        "https://nvd.nist.gov/vuln/detail/CVE-2020-1844"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "intel-dsa-cve-2023-42099-39425",
+      "vendor": "Intel",
+      "product": "Intel Driver & Support Assistant (DSA)",
+      "component": "DSAService.exe",
+      "category": "oem_updater",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2023-42099",
+        "CVE-2023-39425"
+      ],
+      "cwes": [
+        "CWE-59",
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Intel Driver & Support Assistant versions prior to 23.4.37.7 / 23.6.48.9",
+      "fixed_version": "23.6.48.9+",
+      "file_globs": [
+        "DSAService.exe",
+        "DSAUpdateService.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\Intel\\Driver and Support Assistant",
+        "C:\\Program Files\\Intel\\Driver and Support Assistant"
+      ],
+      "service_names": [
+        "DSAService",
+        "DSAUpdateService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Improper link resolution (CWE-59) in the SYSTEM-privileged Intel Driver & Support Assistant service lets a low-privileged local user abuse symbolic links to delete arbitrary files or escalate privileges to SYSTEM.",
+      "remediation": "Update Intel Driver & Support Assistant to the latest version from intel.com, or uninstall DSA after updating your drivers.",
+      "remediation_url": "https://www.intel.com/content/www/us/en/security-center/default.html",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2023-42099",
+        "https://nvd.nist.gov/vuln/detail/CVE-2023-39425"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "lenovo-imcontroller-cve-2021-3922-3969",
+      "vendor": "Lenovo",
+      "product": "Lenovo System Interface Foundation",
+      "component": "IMControllerService",
+      "category": "support_agent",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2021-3922",
+        "CVE-2021-3969"
+      ],
+      "cwes": [
+        "CWE-367",
+        "CWE-427"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Lenovo System Interface Foundation prior to 1.1.20.3",
+      "fixed_version": "1.1.20.3+",
+      "file_globs": [
+        "Lenovo.Modern.ImController.exe"
+      ],
+      "default_paths": [
+        "C:\\Windows\\Lenovo\\ImController\\Service",
+        "C:\\ProgramData\\Lenovo\\ImController\\Plugins"
+      ],
+      "service_names": [
+        "ImControllerService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Time-of-Check Time-of-Use (TOCTOU) plugin signature verification bypass in Lenovo System Interface Foundation (IMControllerService) lets a local user swap plugin DLLs under ProgramData\\Lenovo\\ImController\\Plugins and execute arbitrary code as SYSTEM.",
+      "remediation": "Update Lenovo System Interface Foundation to version 1.1.20.3 or later via Windows Update or Lenovo Support.",
+      "remediation_url": "https://pcsupport.lenovo.com/us/en/product_security/home",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-3922",
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-3969"
       ],
       "added_date": "2026-12-30",
       "updated_date": "2026-12-30"
@@ -215,6 +1017,325 @@
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2024-4696",
         "https://pcsupport.lenovo.com/us/en/product_security/home"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "lenovo-system-update-cve-2026-77873-77882",
+      "vendor": "Lenovo",
+      "product": "Lenovo System Update (ThinkVantage System Update)",
+      "component": "tvsu.exe",
+      "category": "oem_updater",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2026-77873",
+        "CVE-2026-77882"
+      ],
+      "cwes": [
+        "CWE-276",
+        "CWE-502"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": true,
+      "detection_mode": "eol_file_presence",
+      "affected_versions": "All Lenovo System Update versions (End-of-Support Oct 31, 2026; unpatched)",
+      "fixed_version": null,
+      "file_globs": [
+        "tvsu.exe",
+        "Tvsukernel.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\Lenovo\\System Update",
+        "C:\\Program Files\\Lenovo\\System Update"
+      ],
+      "service_names": [
+        "SUService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Improper permissions (CWE-276) and insecure deserialization (CWE-502) in Lenovo System Update (LEN-232748) allow local authenticated users to execute code with elevated privileges. Because Lenovo System Update reached End-of-Support on October 31, 2026, Lenovo will not release security patches.",
+      "remediation": "Uninstall Lenovo System Update completely and migrate to Lenovo Commercial Vantage or manual updates from pcsupport.lenovo.com.",
+      "remediation_url": "https://pcsupport.lenovo.com/us/en/product_security/home",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-77873",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-77882",
+        "https://pcsupport.lenovo.com/us/en/product_security/home"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "lenovo-vantage-cve-2026-0827-12036-15994",
+      "vendor": "Lenovo",
+      "product": "Lenovo Vantage / Lenovo Diagnostics Add-ins",
+      "component": "VantageCoreAddin / HWScanAddin",
+      "category": "support_agent",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2026-0827",
+        "CVE-2026-12036",
+        "CVE-2026-15994"
+      ],
+      "cwes": [
+        "CWE-59",
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Lenovo Vantage & Diagnostics add-ins prior to mid-2026 security updates",
+      "fixed_version": "Patched Lenovo Vantage / Commercial Vantage (mid-2026+)",
+      "file_globs": [
+        "LenovoVantageService.exe",
+        "Lenovo.Vantage.AddinHost.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\Lenovo\\VantageService",
+        "C:\\ProgramData\\Lenovo\\Vantage\\Addins"
+      ],
+      "service_names": [
+        "LenovoVantageService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Improper link following, arbitrary file writes, and file deletion flaws in SYSTEM-privileged Lenovo Vantage and Diagnostics add-ins (HWScanAddin, VantageCoreAddin) allow local authenticated users to escalate privileges.",
+      "remediation": "Update Lenovo Vantage or Commercial Vantage via Microsoft Store / Lenovo Update, and audit permissions under C:\\ProgramData\\Lenovo\\Vantage\\Addins.",
+      "remediation_url": "https://pcsupport.lenovo.com/us/en/product_security/home",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-0827",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-12036",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-15994",
+        "https://pcsupport.lenovo.com/us/en/product_security/home"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "logitech-options-plus-cve-2026-12518",
+      "vendor": "Logitech",
+      "product": "Logitech Logi Options+",
+      "component": "LogiOptionsPlus Updater Service",
+      "category": "peripheral_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2026-12518"
+      ],
+      "cwes": [
+        "CWE-276",
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Logi Options+ Windows installations prior to late-2026 updater hardening",
+      "fixed_version": "Patched Logi Options+ release",
+      "file_globs": [
+        "logioptionsplus_agent.exe",
+        "logioptionsplus_updater.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\LogiOptionsPlus",
+        "C:\\ProgramData\\Logishrd\\LogiOptionsPlus"
+      ],
+      "service_names": [
+        "LogiOptionsPlus Updater Service"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Multi-step local privilege escalation chain in Logitech Logi Options+ combining permissive named-pipe IPC access and updater template handling enables low-privileged local users to execute arbitrary code as NT AUTHORITY\\SYSTEM without user interaction.",
+      "remediation": "Update Logi Options+ to the latest release from logitech.com, or uninstall Logi Options+ if you do not require custom mouse/keyboard macros.",
+      "remediation_url": "https://support.logi.com/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-12518"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "msi-center-cve-2026-157961",
+      "vendor": "MSI",
+      "product": "MSI Center",
+      "component": "MSI Central Service",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2026-157961",
+        "CVE-2026-6102"
+      ],
+      "cwes": [
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "MSI Center builds prior to 2026 security updates",
+      "fixed_version": "Latest patched MSI Center release",
+      "file_globs": [
+        "MSI.CentralServer.exe",
+        "NTIOLib_X64.sys"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\MSI\\MSI Center",
+        "C:\\Program Files\\MSI\\MSI Center"
+      ],
+      "service_names": [
+        "MSI_Central_Service"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Arbitrary file write and low-level NTIOLib driver IOCTL flaws in MSI Center allow low-privileged local users to escalate privileges to NT AUTHORITY\\SYSTEM.",
+      "remediation": "Update MSI Center to the latest version from Microsoft Store or msi.com, or uninstall MSI Center if you do not need Windows fan/RGB controls.",
+      "remediation_url": "https://www.msi.com/Landing/MSI-Center",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-157961",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-6102"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "msi-dragon-center-cve-2021-27965-2026-82908",
+      "vendor": "MSI",
+      "product": "MSI Dragon Center (Discontinued)",
+      "component": "Dragon Center",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2021-27965",
+        "CVE-2026-82908"
+      ],
+      "cwes": [
+        "CWE-276",
+        "CWE-190"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": true,
+      "detection_mode": "eol_file_presence",
+      "affected_versions": "Discontinued MSI Dragon Center installations (superseded by MSI Center)",
+      "fixed_version": null,
+      "file_globs": [
+        "Dragon Center.exe",
+        "DragonCenter*.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\MSI\\Dragon Center",
+        "C:\\Program Files\\MSI\\Dragon Center",
+        "C:\\ProgramData\\MSI\\Dragon Center"
+      ],
+      "service_names": [
+        "MSI_Central_Service"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Discontinued MSI Dragon Center suite shipped with weak ProgramData directory permissions and vulnerable low-level NTIOLib helper drivers allowing local privilege escalation to SYSTEM.",
+      "remediation": "Uninstall MSI Dragon Center and its SDK completely, remove residual files under C:\\ProgramData\\MSI\\Dragon Center, and migrate to the latest MSI Center only if required.",
+      "remediation_url": "https://www.msi.com/Landing/MSI-Center",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-27965",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-82908"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "nvidia-geforce-experience-cve-2022-31611-2020-5977",
+      "vendor": "NVIDIA",
+      "product": "NVIDIA GeForce Experience / Installer",
+      "component": "NVIDIA Web Helper / NVContainer",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2022-31611",
+        "CVE-2022-42292",
+        "CVE-2020-5977"
+      ],
+      "cwes": [
+        "CWE-427",
+        "CWE-59"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "NVIDIA GeForce Experience prior to 3.26 / legacy GPU installers",
+      "fixed_version": "NVIDIA App / GeForce Experience 3.26+",
+      "file_globs": [
+        "NVIDIA Web Helper.exe",
+        "NVDisplay.Container.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\NVIDIA Corporation\\NVIDIA GeForce Experience",
+        "C:\\Program Files\\NVIDIA Corporation\\Display.NvContainer"
+      ],
+      "service_names": [
+        "NVDisplay.ContainerLocalSystem",
+        "NvContainerLocalSystem"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Uncontrolled Search Path Element (CWE-427) DLL hijacking and symbolic link handling flaws in NVIDIA GeForce Experience, Web Helper, and NVContainer installers allow local users to execute arbitrary code with elevated privileges.",
+      "remediation": "Upgrade from legacy GeForce Experience to the latest NVIDIA App and current NVIDIA display drivers from nvidia.com.",
+      "remediation_url": "https://www.nvidia.com/en-us/security/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-31611",
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-42292",
+        "https://nvd.nist.gov/vuln/detail/CVE-2020-5977"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "nzxt-cam-cve-2020-13514-13519",
+      "vendor": "NZXT",
+      "product": "NZXT CAM",
+      "component": "NZXT CAM / WinRing0",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2020-13514",
+        "CVE-2020-13519"
+      ],
+      "cwes": [
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "NZXT CAM versions shipping unhardened WinRing0x64.sys (4.8.x and earlier)",
+      "fixed_version": "Latest patched NZXT CAM release",
+      "file_globs": [
+        "NZXT CAM.exe",
+        "WinRing0x64.sys"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\NZXT CAM",
+        "C:\\Users\\*\\AppData\\Local\\Programs\\NZXT CAM"
+      ],
+      "service_names": [
+        "WinRing0_1_2_0"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Older versions of NZXT CAM exposed unrestricted privileged hardware I/O through the bundled WinRing0x64.sys driver, enabling low-privileged local users to execute arbitrary Ring 0 operations and escalate to SYSTEM.",
+      "remediation": "Update NZXT CAM to the latest version and ensure no legacy WinRing0x64.sys driver remains installed.",
+      "remediation_url": "https://nzxt.com/software/cam",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2020-13514",
+        "https://nvd.nist.gov/vuln/detail/CVE-2020-13519"
       ],
       "added_date": "2026-12-30",
       "updated_date": "2026-12-30"
@@ -296,6 +1417,270 @@
       "remediation_url": "https://www.razer.com/synapse-3",
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2022-47631"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "realtek-audio-service-cve-2020-37252-2019-25345",
+      "vendor": "Realtek",
+      "product": "Realtek HD Audio Universal Service",
+      "component": "RtkAudioService64.exe",
+      "category": "hardware_utility",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2020-37252",
+        "CVE-2019-25345"
+      ],
+      "cwes": [
+        "CWE-428",
+        "CWE-427"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Legacy Realtek HD Audio driver packages registering unquoted RtkAudioService64.exe paths",
+      "fixed_version": "Modern UAD Realtek Audio drivers (properly quoted ImagePath)",
+      "file_globs": [
+        "RtkAudioService64.exe",
+        "RtkAudUService64.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\Realtek\\Audio\\HDA",
+        "C:\\Windows\\System32"
+      ],
+      "service_names": [
+        "RtkAudioService",
+        "RtkAudioUniversalService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Legacy Realtek HD Audio packages registered RtkAudioService64.exe with an unquoted Windows service path containing spaces (CWE-428), allowing local attackers to plant a rogue executable in parent paths and escalate to SYSTEM.",
+      "remediation": "Update to the latest Realtek UAD audio driver from your PC or motherboard vendor, or wrap the RtkAudioService ImagePath in double quotes.",
+      "remediation_url": "https://www.realtek.com/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2020-37252",
+        "https://nvd.nist.gov/vuln/detail/CVE-2019-25345"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "samsung-magician-cve-2026-109079-2025-57836",
+      "vendor": "Samsung",
+      "product": "Samsung Magician",
+      "component": "SamsungMagician / Installer",
+      "category": "hardware_utility",
+      "os": [
+        "windows",
+        "macos"
+      ],
+      "cves": [
+        "CVE-2026-109079",
+        "CVE-2025-57836",
+        "CVE-2024-31953"
+      ],
+      "cwes": [
+        "CWE-427",
+        "CWE-269"
+      ],
+      "cvss_score": 8.4,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Samsung Magician 8.1 through 9.0.1 (CVE-2026-109079) and earlier vulnerable installers",
+      "fixed_version": "Samsung Magician 9.0.2+",
+      "file_globs": [
+        "SamsungMagician.exe",
+        "SamsungMagicianSVC.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files (x86)\\Samsung\\Samsung Magician",
+        "C:\\Program Files\\Samsung\\Samsung Magician"
+      ],
+      "service_names": [
+        "SamsungMagicianSVC"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Samsung Magician suffered from privileged IPC exposure to untrusted web content (CVE-2026-109079), Windows installer temporary-directory DLL hijacking (CVE-2025-57836), and macOS installer tampering LPE (CVE-2024-31953).",
+      "remediation": "Update Samsung Magician to the latest release from samsung.com, or uninstall it after updating your SSD firmware.",
+      "remediation_url": "https://semiconductor.samsung.com/consumer-storage/support/tools/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-109079",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-57836",
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-31953"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "steelseries-gg-cve-2023-31461-31462",
+      "vendor": "SteelSeries",
+      "product": "SteelSeries GG",
+      "component": "SteelSeriesGG / IPC Server",
+      "category": "peripheral_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2023-31461",
+        "CVE-2023-31462"
+      ],
+      "cwes": [
+        "CWE-22",
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "SteelSeries GG versions prior to 40.0.0",
+      "fixed_version": "40.0.0+",
+      "file_globs": [
+        "SteelSeriesGG.exe",
+        "SteelSeriesGGClient.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\SteelSeries\\GG"
+      ],
+      "service_names": [
+        "SteelSeriesUpdateService"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Path traversal and insecure local IPC permission checks in SteelSeries GG's subapplication and service framework allow an unprivileged local user to execute arbitrary code with elevated privileges.",
+      "remediation": "Update SteelSeries GG to version 40.0.0 or newer from steelseries.com.",
+      "remediation_url": "https://steelseries.com/gg",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2023-31461",
+        "https://nvd.nist.gov/vuln/detail/CVE-2023-31462"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "synaptics-displaylink-cve-2023-4936",
+      "vendor": "Synaptics",
+      "product": "DisplayLink USB Graphics Software",
+      "component": "DisplayLink Installer",
+      "category": "peripheral_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2023-4936"
+      ],
+      "cwes": [
+        "CWE-427"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "DisplayLink USB Graphics Software for Windows up to 11.1 M1",
+      "fixed_version": "11.2 M0+",
+      "file_globs": [
+        "DisplayLinkManager.exe",
+        "DisplayLinkUserAgent.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\DisplayLink Core Software"
+      ],
+      "service_names": [
+        "DisplayLinkManager"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "DLL sideloading vulnerability (CWE-427) in DisplayLink USB Graphics Software installers up to 11.1 M1 allows a local user to plant a malicious DLL during elevated installation and escalate privileges.",
+      "remediation": "Update DisplayLink USB Graphics Software to version 11.2 M0 or newer from synaptics.com and delete legacy downloaded installers.",
+      "remediation_url": "https://www.synaptics.com/products/displaylink-graphics/downloads/windows",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2023-4936"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "synaptics-fingerprint-coinstaller-cve-2025-11772",
+      "vendor": "Synaptics",
+      "product": "Synaptics Fingerprint Driver Co-Installer",
+      "component": "CheckFPDatabase.exe / USB Co-Installer",
+      "category": "co_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2025-11772"
+      ],
+      "cwes": [
+        "CWE-427"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Unpatched Synaptics USB fingerprint driver co-installer packages using C:\\ProgramData\\Synaptics",
+      "fixed_version": "Patched Synaptics fingerprint driver via Windows Update / PC OEM",
+      "file_globs": [
+        "CheckFPDatabase.exe"
+      ],
+      "default_paths": [
+        "C:\\ProgramData\\Synaptics",
+        "C:\\Windows\\System32\\DriverStore\\FileRepository"
+      ],
+      "service_names": [],
+      "vulnerable_sha256": [],
+      "summary": "Uncontrolled Search Path Element (CWE-427) DLL hijacking in the Synaptics fingerprint USB driver co-installer (CheckFPDatabase.exe loading WTSAPI32.dll from C:\\ProgramData\\Synaptics) enables standard local users to escalate privileges to SYSTEM.",
+      "remediation": "Install the latest Synaptics fingerprint driver update from Windows Update or your laptop OEM and verify C:\\ProgramData\\Synaptics is not writable by standard users.",
+      "remediation_url": "https://www.synaptics.com/",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-11772"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30"
+    },
+    {
+      "id": "wacom-center-driver-cve-2024-9766-12552",
+      "vendor": "Wacom",
+      "product": "Wacom Tablet Driver / Wacom Center",
+      "component": "WTabletServicePro",
+      "category": "peripheral_installer",
+      "os": [
+        "windows"
+      ],
+      "cves": [
+        "CVE-2024-9766",
+        "CVE-2024-12552",
+        "CVE-2023-32162"
+      ],
+      "cwes": [
+        "CWE-59",
+        "CWE-269"
+      ],
+      "cvss_score": 7.8,
+      "severity": "high",
+      "eol": false,
+      "detection_mode": "version_or_hash",
+      "affected_versions": "Wacom Tablet Drivers for Windows prior to late-2024 patched releases",
+      "fixed_version": "Latest Wacom Tablet Driver from wacom.com",
+      "file_globs": [
+        "WTabletServicePro.exe",
+        "Wacom_Tablet.exe"
+      ],
+      "default_paths": [
+        "C:\\Program Files\\Tablet\\Wacom"
+      ],
+      "service_names": [
+        "WTabletServicePro"
+      ],
+      "vulnerable_sha256": [],
+      "summary": "Link-following and insecure file-handling flaws in the SYSTEM-privileged Wacom tablet driver service (WTabletServicePro) allow low-privileged local users to execute arbitrary code with SYSTEM privileges.",
+      "remediation": "Update Wacom Tablet Driver and Wacom Center to the latest version from wacom.com/support/product-support/drivers.",
+      "remediation_url": "https://www.wacom.com/en-us/support/product-support/drivers",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-9766",
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-12552",
+        "https://nvd.nist.gov/vuln/detail/CVE-2023-32162"
       ],
       "added_date": "2026-12-30",
       "updated_date": "2026-12-30"
